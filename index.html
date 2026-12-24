@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seminário Teológico Imagine · Uberlândia/MG</title>
-<meta name="description" content="Formação teológica da Igreja Batista Imagine, em Uberlândia/MG. Curso em quatro módulos, com aulas presenciais à noite.">
+<meta name="description" content="Formação teológica da Igreja Batista Imagine, em Uberlândia/MG. Aulas presenciais às quartas e quintas-feiras, das 19h30 às 22h10. Informações e matrículas em breve.">
 <link rel="icon" href="emblema.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,12 +43,14 @@ section.bloco{padding:84px 0}
 h2{font-family:var(--serif);font-weight:700;color:var(--marinho);font-size:clamp(32px,4.4vw,46px);line-height:1.1;text-align:center}
 h2::after{content:"";display:block;width:64px;height:3px;background:var(--ouro);margin:16px auto 0}
 .intro{max-width:700px;margin:24px auto 0;text-align:center;color:var(--tinta-2)}
-.modulos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
-.modulo{background:#fff;border:1px solid var(--linha);border-top:4px solid var(--ouro);border-radius:14px;padding:28px 18px;text-align:center}
-.modulo b{display:block;font-family:var(--serif);font-size:46px;color:var(--marinho);line-height:1}
-.modulo span{display:block;margin-top:8px;font-size:15px;color:var(--tinta-2);text-transform:uppercase;letter-spacing:.14em}
-.info{display:flex;justify-content:center;gap:14px 34px;flex-wrap:wrap;margin-top:34px;font-weight:600;color:var(--marinho)}
-.info div::before{content:"◆";color:var(--ouro);margin-right:10px;font-size:13px}
+.quando{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.dado{background:#fff;border:1px solid var(--linha);border-top:4px solid var(--ouro);border-radius:14px;padding:28px 18px;text-align:center}
+.dado span{display:block;margin-bottom:8px;font-size:14px;color:var(--tinta-2);text-transform:uppercase;letter-spacing:.14em}
+.dado b{display:block;font-family:var(--serif);font-size:30px;color:var(--marinho);line-height:1.15}
+.aviso{display:inline-block;margin-top:28px;padding:10px 22px;border:1px solid var(--ouro);border-radius:999px;text-decoration:none;color:#fff;background:rgba(201,162,74,.14)}
+.aviso strong{color:var(--ouro)}
+.matriculas{background:var(--ouro-claro);text-align:center;padding:72px 0}
+.matriculas .sobretitulo{margin:0 0 6px;color:var(--marinho)}
 .siga{background:var(--marinho);color:#fff;text-align:center}
 .siga h2{color:#fff}
 .siga .intro{color:#c9d2ea}
@@ -66,7 +68,7 @@ footer{background:var(--marinho-escuro);color:#aab5d4;text-align:center;padding:
 footer img{width:56px;height:56px;border-radius:50%;margin-bottom:12px}
 footer strong{display:block;color:#fff;font-family:var(--serif);font-size:22px}
 a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
-@media (max-width:860px){.modulos{grid-template-columns:repeat(2,1fr)}.itens{grid-template-columns:1fr}.local{grid-template-columns:1fr}nav{display:none}}
+@media (max-width:860px){.quando{grid-template-columns:1fr}.itens{grid-template-columns:1fr}.local{grid-template-columns:1fr}nav{display:none}}
 @media (max-width:480px){body{font-size:17px}.acoes .btn{width:100%}section.bloco{padding:60px 0}.capa{padding:120px 0 72px}.capa img{width:132px;height:132px}}
 </style>
 </head>
@@ -74,7 +76,7 @@ a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
 <header>
   <div class="faixa">
     <a class="marca" href="#"><img src="emblema.png" alt=""><span>Seminário Imagine</span></a>
-    <nav><a href="#curso">O curso</a><a href="#siga">Área do aluno</a><a href="#contato">Contato</a></nav>
+    <nav><a href="#curso">O curso</a><a href="#matriculas">Matrículas</a><a href="#siga">Área do aluno</a><a href="#contato">Contato</a></nav>
   </div>
 </header>
 
@@ -85,6 +87,7 @@ a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
     <span class="sobretitulo">Igreja Batista Imagine · Uberlândia/MG</span>
     <h1>Seminário Teológico Imagine</h1>
     <p>Formação para conhecer a Palavra de Deus com profundidade e servir à igreja com fundamento.</p>
+    <a class="aviso" href="#matriculas">Informações e matrículas: <strong>em breve!</strong></a>
     <div class="acoes">
       <a class="btn btn-ouro" href="https://tr.ee/siga">Entrar no SIGA</a>
       <a class="btn btn-linha" href="#curso">Conhecer o curso</a>
@@ -101,14 +104,21 @@ a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
 <section class="bloco" id="curso">
   <div class="faixa">
     <h2>O curso</h2>
-    <p class="intro">Uma caminhada organizada em quatro módulos, presencial, em comunidade e voltada para o serviço na igreja local.</p>
-    <div class="modulos">
-      <div class="modulo"><b>I</b><span>Módulo</span></div>
-      <div class="modulo"><b>II</b><span>Módulo</span></div>
-      <div class="modulo"><b>III</b><span>Módulo</span></div>
-      <div class="modulo"><b>IV</b><span>Módulo</span></div>
+    <p class="intro">Um curso presencial, vivido em comunidade, para quem deseja estudar a Bíblia e servir melhor na igreja local.</p>
+    <div class="quando">
+      <div class="dado"><span>Dias de aula</span><b>Quartas e quintas-feiras</b></div>
+      <div class="dado"><span>Horário</span><b>Das 19h30 às 22h10</b></div>
+      <div class="dado"><span>Local</span><b>Grand Ville, Uberlândia</b></div>
     </div>
-    <div class="info"><div>Aulas presenciais à noite</div><div>Das 19h30 às 22h10</div></div>
+  </div>
+</section>
+
+<section class="matriculas" id="matriculas">
+  <div class="faixa">
+    <span class="sobretitulo">Informações e matrículas</span>
+    <h2>Em breve!</h2>
+    <p class="intro">Siga o nosso Instagram para saber quando as matrículas abrirem.</p>
+    <div class="acoes"><a class="btn btn-ouro" href="https://instagram.com/imagineteologia" target="_blank" rel="noopener">Acompanhar @imagineteologia</a></div>
   </div>
 </section>
 
